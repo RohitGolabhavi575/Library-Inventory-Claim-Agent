@@ -1,0 +1,4832 @@
+{
+  "sweep": {
+    "id": "8b2741c8cca7485492bdc77fbd6f1f28",
+    "captured_at": "2026-11-30T17:03:48.194865+00:00",
+    "device": "",
+    "duration_s": 11.215,
+    "country": "IN",
+    "currency": "INR"
+  },
+  "room": {
+    "length_m": null,
+    "width_m": null,
+    "height_m": null,
+    "floor_area_m2": null,
+    "wall_area_m2": null,
+    "shelved_wall_area_m2": null,
+    "scale_method": "",
+    "confidence": null
+  },
+  "books": [
+    {
+      "id": "B00001",
+      "shelf": "",
+      "position": 1,
+      "frame_ref": "frame_000000.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00002",
+      "shelf": "",
+      "position": 2,
+      "frame_ref": "frame_000000.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00003",
+      "shelf": "",
+      "position": 3,
+      "frame_ref": "frame_000000.jpg",
+      "status": "identified",
+      "title": "Anatomy of a Breakthrough",
+      "author": "Adam Alter",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9844,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00004",
+      "shelf": "",
+      "position": 4,
+      "frame_ref": "frame_000000.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00005",
+      "shelf": "",
+      "position": 5,
+      "frame_ref": "frame_000000.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00006",
+      "shelf": "",
+      "position": 6,
+      "frame_ref": "frame_000000.jpg",
+      "status": "identified",
+      "title": "HBR Guide to Emotional Intelligence",
+      "author": "HBR",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.7535,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00007",
+      "shelf": "",
+      "position": 7,
+      "frame_ref": "frame_000000.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00008",
+      "shelf": "",
+      "position": 8,
+      "frame_ref": "frame_000000.jpg",
+      "status": "identified",
+      "title": "HBR Guide to Generative AI for Managers",
+      "author": "Elisa Farri, Gabriele Rosani",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.7422,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00010",
+      "shelf": "",
+      "position": 9,
+      "frame_ref": "frame_000001.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00013",
+      "shelf": "",
+      "position": 10,
+      "frame_ref": "frame_000001.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00014",
+      "shelf": "",
+      "position": 11,
+      "frame_ref": "frame_000001.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00015",
+      "shelf": "",
+      "position": 12,
+      "frame_ref": "frame_000001.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00016",
+      "shelf": "",
+      "position": 13,
+      "frame_ref": "frame_000002.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00017",
+      "shelf": "",
+      "position": 14,
+      "frame_ref": "frame_000002.jpg",
+      "status": "identified",
+      "title": "Anatomy of a Breakthrough",
+      "author": "Adam Alter",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9823,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00018",
+      "shelf": "",
+      "position": 15,
+      "frame_ref": "frame_000002.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00019",
+      "shelf": "",
+      "position": 16,
+      "frame_ref": "frame_000002.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00020",
+      "shelf": "",
+      "position": 17,
+      "frame_ref": "frame_000002.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00021",
+      "shelf": "",
+      "position": 18,
+      "frame_ref": "frame_000002.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00022",
+      "shelf": "",
+      "position": 19,
+      "frame_ref": "frame_000002.jpg",
+      "status": "identified",
+      "title": "Upshift",
+      "author": "Ben Ramalingam",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9852,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00023",
+      "shelf": "",
+      "position": 20,
+      "frame_ref": "frame_000002.jpg",
+      "status": "identified",
+      "title": "Upshift",
+      "author": "Ben Ramalingam",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.988,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00024",
+      "shelf": "",
+      "position": 21,
+      "frame_ref": "frame_000003.jpg",
+      "status": "identified",
+      "title": "Anatomy of a Breakthrough",
+      "author": "Adam Alter",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9835,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00025",
+      "shelf": "",
+      "position": 22,
+      "frame_ref": "frame_000003.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00026",
+      "shelf": "",
+      "position": 23,
+      "frame_ref": "frame_000003.jpg",
+      "status": "identified",
+      "title": "HBR Guide to Emotional Intelligence",
+      "author": "HBR",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.752,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00028",
+      "shelf": "",
+      "position": 24,
+      "frame_ref": "frame_000003.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00029",
+      "shelf": "",
+      "position": 25,
+      "frame_ref": "frame_000003.jpg",
+      "status": "identified",
+      "title": "Upshift",
+      "author": "Ben Ramalingam",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9852,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00031",
+      "shelf": "",
+      "position": 26,
+      "frame_ref": "frame_000003.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00033",
+      "shelf": "",
+      "position": 27,
+      "frame_ref": "frame_000004.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00034",
+      "shelf": "",
+      "position": 28,
+      "frame_ref": "frame_000004.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00035",
+      "shelf": "",
+      "position": 29,
+      "frame_ref": "frame_000004.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00036",
+      "shelf": "",
+      "position": 30,
+      "frame_ref": "frame_000004.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00037",
+      "shelf": "",
+      "position": 31,
+      "frame_ref": "frame_000004.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00038",
+      "shelf": "",
+      "position": 32,
+      "frame_ref": "frame_000004.jpg",
+      "status": "identified",
+      "title": "Upshift",
+      "author": "Ben Ramalingam",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9024,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00040",
+      "shelf": "",
+      "position": 33,
+      "frame_ref": "frame_000004.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00041",
+      "shelf": "",
+      "position": 34,
+      "frame_ref": "frame_000004.jpg",
+      "status": "identified",
+      "title": "Upshift",
+      "author": "Ben Ramalingam",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9852,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00042",
+      "shelf": "",
+      "position": 35,
+      "frame_ref": "frame_000005.jpg",
+      "status": "identified",
+      "title": "Power Code",
+      "author": "Katty Kay, Claire Shipman",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9846,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00043",
+      "shelf": "",
+      "position": 36,
+      "frame_ref": "frame_000005.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00044",
+      "shelf": "",
+      "position": 37,
+      "frame_ref": "frame_000005.jpg",
+      "status": "identified",
+      "title": "Upshift",
+      "author": "Ben Ramalingam",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9852,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00045",
+      "shelf": "",
+      "position": 38,
+      "frame_ref": "frame_000005.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00046",
+      "shelf": "",
+      "position": 39,
+      "frame_ref": "frame_000005.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00047",
+      "shelf": "",
+      "position": 40,
+      "frame_ref": "frame_000005.jpg",
+      "status": "identified",
+      "title": "Upshift",
+      "author": "Ben Ramalingam",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9871,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00048",
+      "shelf": "",
+      "position": 41,
+      "frame_ref": "frame_000005.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00049",
+      "shelf": "",
+      "position": 42,
+      "frame_ref": "frame_000005.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00050",
+      "shelf": "",
+      "position": 43,
+      "frame_ref": "frame_000005.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00051",
+      "shelf": "",
+      "position": 44,
+      "frame_ref": "frame_000005.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00052",
+      "shelf": "",
+      "position": 45,
+      "frame_ref": "frame_000006.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00053",
+      "shelf": "",
+      "position": 46,
+      "frame_ref": "frame_000006.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00054",
+      "shelf": "",
+      "position": 47,
+      "frame_ref": "frame_000006.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00055",
+      "shelf": "",
+      "position": 48,
+      "frame_ref": "frame_000006.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00056",
+      "shelf": "",
+      "position": 49,
+      "frame_ref": "frame_000006.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00057",
+      "shelf": "",
+      "position": 50,
+      "frame_ref": "frame_000006.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00058",
+      "shelf": "",
+      "position": 51,
+      "frame_ref": "frame_000006.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00059",
+      "shelf": "",
+      "position": 52,
+      "frame_ref": "frame_000006.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00060",
+      "shelf": "",
+      "position": 53,
+      "frame_ref": "frame_000006.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00061",
+      "shelf": "",
+      "position": 54,
+      "frame_ref": "frame_000007.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00062",
+      "shelf": "",
+      "position": 55,
+      "frame_ref": "frame_000007.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00063",
+      "shelf": "",
+      "position": 56,
+      "frame_ref": "frame_000007.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00064",
+      "shelf": "",
+      "position": 57,
+      "frame_ref": "frame_000007.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00065",
+      "shelf": "",
+      "position": 58,
+      "frame_ref": "frame_000007.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00066",
+      "shelf": "",
+      "position": 59,
+      "frame_ref": "frame_000007.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00067",
+      "shelf": "",
+      "position": 60,
+      "frame_ref": "frame_000007.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00068",
+      "shelf": "",
+      "position": 61,
+      "frame_ref": "frame_000007.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00069",
+      "shelf": "",
+      "position": 62,
+      "frame_ref": "frame_000007.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00070",
+      "shelf": "",
+      "position": 63,
+      "frame_ref": "frame_000007.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00071",
+      "shelf": "",
+      "position": 64,
+      "frame_ref": "frame_000007.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00072",
+      "shelf": "",
+      "position": 65,
+      "frame_ref": "frame_000007.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00073",
+      "shelf": "",
+      "position": 66,
+      "frame_ref": "frame_000008.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00074",
+      "shelf": "",
+      "position": 67,
+      "frame_ref": "frame_000008.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00075",
+      "shelf": "",
+      "position": 68,
+      "frame_ref": "frame_000008.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00076",
+      "shelf": "",
+      "position": 69,
+      "frame_ref": "frame_000008.jpg",
+      "status": "identified",
+      "title": "Office Secrets",
+      "author": "Harish Bhat",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.99,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00077",
+      "shelf": "",
+      "position": 70,
+      "frame_ref": "frame_000008.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00078",
+      "shelf": "",
+      "position": 71,
+      "frame_ref": "frame_000008.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00079",
+      "shelf": "",
+      "position": 72,
+      "frame_ref": "frame_000008.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00080",
+      "shelf": "",
+      "position": 73,
+      "frame_ref": "frame_000008.jpg",
+      "status": "identified",
+      "title": "Never Split the Difference",
+      "author": "Chris Voss, Tahl Raz",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9855,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00081",
+      "shelf": "",
+      "position": 74,
+      "frame_ref": "frame_000008.jpg",
+      "status": "identified",
+      "title": "Never Split the Difference",
+      "author": "Chris Voss, Tahl Raz",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9851,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00082",
+      "shelf": "",
+      "position": 75,
+      "frame_ref": "frame_000008.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00083",
+      "shelf": "",
+      "position": 76,
+      "frame_ref": "frame_000008.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00084",
+      "shelf": "",
+      "position": 77,
+      "frame_ref": "frame_000008.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00085",
+      "shelf": "",
+      "position": 78,
+      "frame_ref": "frame_000008.jpg",
+      "status": "identified",
+      "title": "Never Split the Difference",
+      "author": "Chris Voss, Tahl Raz",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9853,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00086",
+      "shelf": "",
+      "position": 79,
+      "frame_ref": "frame_000008.jpg",
+      "status": "identified",
+      "title": "Talk Like TED",
+      "author": "Carmine Gallo",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.8505,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00087",
+      "shelf": "",
+      "position": 80,
+      "frame_ref": "frame_000009.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00088",
+      "shelf": "",
+      "position": 81,
+      "frame_ref": "frame_000009.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00089",
+      "shelf": "",
+      "position": 82,
+      "frame_ref": "frame_000009.jpg",
+      "status": "identified",
+      "title": "Freakonomics",
+      "author": "Steven D. Levitt, Stephen J. Dubner",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9083,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00090",
+      "shelf": "",
+      "position": 83,
+      "frame_ref": "frame_000009.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00091",
+      "shelf": "",
+      "position": 84,
+      "frame_ref": "frame_000009.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00092",
+      "shelf": "",
+      "position": 85,
+      "frame_ref": "frame_000009.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00093",
+      "shelf": "",
+      "position": 86,
+      "frame_ref": "frame_000009.jpg",
+      "status": "identified",
+      "title": "Talk Like TED",
+      "author": "Carmine Gallo",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.8505,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00094",
+      "shelf": "",
+      "position": 87,
+      "frame_ref": "frame_000009.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00095",
+      "shelf": "",
+      "position": 88,
+      "frame_ref": "frame_000009.jpg",
+      "status": "identified",
+      "title": "Never Split the Difference",
+      "author": "Chris Voss, Tahl Raz",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9842,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00096",
+      "shelf": "",
+      "position": 89,
+      "frame_ref": "frame_000009.jpg",
+      "status": "identified",
+      "title": "Never Split the Difference",
+      "author": "Chris Voss, Tahl Raz",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9853,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00097",
+      "shelf": "",
+      "position": 90,
+      "frame_ref": "frame_000009.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00098",
+      "shelf": "",
+      "position": 91,
+      "frame_ref": "frame_000009.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00099",
+      "shelf": "",
+      "position": 92,
+      "frame_ref": "frame_000009.jpg",
+      "status": "identified",
+      "title": "Office Secrets",
+      "author": "Harish Bhat",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9886,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00100",
+      "shelf": "",
+      "position": 93,
+      "frame_ref": "frame_000009.jpg",
+      "status": "identified",
+      "title": "Talk Like TED",
+      "author": "Carmine Gallo",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.986,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00101",
+      "shelf": "",
+      "position": 94,
+      "frame_ref": "frame_000010.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00102",
+      "shelf": "",
+      "position": 95,
+      "frame_ref": "frame_000010.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00103",
+      "shelf": "",
+      "position": 96,
+      "frame_ref": "frame_000010.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00104",
+      "shelf": "",
+      "position": 97,
+      "frame_ref": "frame_000010.jpg",
+      "status": "identified",
+      "title": "Office Secrets",
+      "author": "Harish Bhat",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9875,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00105",
+      "shelf": "",
+      "position": 98,
+      "frame_ref": "frame_000010.jpg",
+      "status": "identified",
+      "title": "Never Split the Difference",
+      "author": "Chris Voss, Tahl Raz",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9739,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00106",
+      "shelf": "",
+      "position": 99,
+      "frame_ref": "frame_000010.jpg",
+      "status": "identified",
+      "title": "Never Split the Difference",
+      "author": "Chris Voss, Tahl Raz",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9442,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00107",
+      "shelf": "",
+      "position": 100,
+      "frame_ref": "frame_000010.jpg",
+      "status": "identified",
+      "title": "Inner Journey",
+      "author": "Vraja Bihari Das",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9069,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00108",
+      "shelf": "",
+      "position": 101,
+      "frame_ref": "frame_000010.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00109",
+      "shelf": "",
+      "position": 102,
+      "frame_ref": "frame_000011.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00110",
+      "shelf": "",
+      "position": 103,
+      "frame_ref": "frame_000011.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00111",
+      "shelf": "",
+      "position": 104,
+      "frame_ref": "frame_000011.jpg",
+      "status": "identified",
+      "title": "In Search of Excellence",
+      "author": "Thomas J. Peters, Robert H. Waterman",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9844,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00112",
+      "shelf": "",
+      "position": 105,
+      "frame_ref": "frame_000011.jpg",
+      "status": "identified",
+      "title": "The Diary of a CEO",
+      "author": "Steven Bartlett",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9865,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00113",
+      "shelf": "",
+      "position": 106,
+      "frame_ref": "frame_000011.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00114",
+      "shelf": "",
+      "position": 107,
+      "frame_ref": "frame_000011.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00115",
+      "shelf": "",
+      "position": 108,
+      "frame_ref": "frame_000011.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00116",
+      "shelf": "",
+      "position": 109,
+      "frame_ref": "frame_000011.jpg",
+      "status": "identified",
+      "title": "The Diary of a CEO",
+      "author": "Steven Bartlett",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9847,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00117",
+      "shelf": "",
+      "position": 110,
+      "frame_ref": "frame_000011.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00118",
+      "shelf": "",
+      "position": 111,
+      "frame_ref": "frame_000011.jpg",
+      "status": "identified",
+      "title": "The Diary of a CEO",
+      "author": "Steven Bartlett",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9851,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00119",
+      "shelf": "",
+      "position": 112,
+      "frame_ref": "frame_000011.jpg",
+      "status": "unidentified",
+      "title": "",
+      "author": "",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": null,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    }
+  ],
+  "items": [],
+  "totals": {
+    "book_count": 112,
+    "books_identified": 33,
+    "books_unidentified": 79,
+    "shelf_run_m": null,
+    "books_replacement_cost": null,
+    "books_used_value": null,
+    "items_replacement_cost_low": 0,
+    "items_replacement_cost_high": 0,
+    "excluded_from_totals": 112
+  },
+  "review_queue": [
+    {
+      "ref_id": "B00001",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00001",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00001",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00001",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00002",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00002",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00002",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00002",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00003",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00003",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00003",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00004",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00004",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00004",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00004",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00005",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00005",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00005",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00005",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00006",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00006",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00006",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00007",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00007",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00007",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00007",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00008",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00008",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00008",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00010",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00010",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00010",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00010",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00013",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00013",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00013",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00013",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00014",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00014",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00014",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00014",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00015",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00015",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00015",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00015",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00016",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00016",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00016",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00016",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00017",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00017",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00017",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00018",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00018",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00018",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00018",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00019",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00019",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00019",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00019",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00020",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00020",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00020",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00020",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00021",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00021",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00021",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00021",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00022",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00022",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00022",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00023",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00023",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00023",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00024",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00024",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00024",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00025",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00025",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00025",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00025",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00026",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00026",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00026",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00028",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00028",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00028",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00028",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00029",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00029",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00029",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00031",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00031",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00031",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00031",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00033",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00033",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00033",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00033",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00034",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00034",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00034",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00034",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00035",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00035",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00035",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00035",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00036",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00036",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00036",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00036",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00037",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00037",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00037",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00037",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00038",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00038",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00038",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00040",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00040",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00040",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00040",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00041",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00041",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00041",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00042",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00042",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00042",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00043",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00043",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00043",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00043",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00044",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00044",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00044",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00045",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00045",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00045",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00045",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00046",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00046",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00046",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00046",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00047",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00047",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00047",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00048",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00048",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00048",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00048",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00049",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00049",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00049",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00049",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00050",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00050",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00050",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00050",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00051",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00051",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00051",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00051",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00052",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00052",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00052",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00052",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00053",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00053",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00053",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00053",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00054",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00054",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00054",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00054",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00055",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00055",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00055",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00055",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00056",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00056",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00056",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00056",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00057",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00057",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00057",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00057",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00058",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00058",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00058",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00058",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00059",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00059",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00059",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00059",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00060",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00060",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00060",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00060",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00061",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00061",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00061",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00061",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00062",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00062",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00062",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00062",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00063",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00063",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00063",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00063",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00064",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00064",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00064",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00064",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00065",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00065",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00065",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00065",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00066",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00066",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00066",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00066",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00067",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00067",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00067",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00067",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00068",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00068",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00068",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00068",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00069",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00069",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00069",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00069",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00070",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00070",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00070",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00070",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00071",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00071",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00071",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00071",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00072",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00072",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00072",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00072",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00073",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00073",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00073",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00073",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00074",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00074",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00074",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00074",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00075",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00075",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00075",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00075",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00076",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00076",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00076",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00077",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00077",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00077",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00077",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00078",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00078",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00078",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00078",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00079",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00079",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00079",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00079",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00080",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00080",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00080",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00081",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00081",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00081",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00082",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00082",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00082",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00082",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00083",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00083",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00083",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00083",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00084",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00084",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00084",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00084",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00085",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00085",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00085",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00086",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00086",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00086",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00087",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00087",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00087",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00087",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00088",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00088",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00088",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00088",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00089",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00089",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00089",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00090",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00090",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00090",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00090",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00091",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00091",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00091",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00091",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00092",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00092",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00092",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00092",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00093",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00093",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00093",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00094",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00094",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00094",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00094",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00095",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00095",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00095",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00096",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00096",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00096",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00097",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00097",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00097",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00097",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00098",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00098",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00098",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00098",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00099",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00099",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00099",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00100",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00100",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00100",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00101",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00101",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00101",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00101",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00102",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00102",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00102",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00102",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00103",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00103",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00103",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00103",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00104",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00104",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00104",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00105",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00105",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00105",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00106",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00106",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00106",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00107",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00107",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00107",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00108",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00108",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00108",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00108",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00109",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00109",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00109",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00109",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00110",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00110",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00110",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00110",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00111",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00111",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00111",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00112",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00112",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00112",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00113",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00113",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00113",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00113",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00114",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00114",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00114",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00114",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00115",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00115",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00115",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00115",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00116",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00116",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00116",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00117",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00117",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00117",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00117",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00118",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00118",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00118",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00119",
+      "reason": "Book work could not be identified confidently from spine OCR."
+    },
+    {
+      "ref_id": "B00119",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00119",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00119",
+      "reason": "No verified used-market offer."
+    }
+  ]
+}

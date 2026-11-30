@@ -1,0 +1,32 @@
+book_id,isbn,format,publisher,edition,verified,notes
+B00003,9781788706209,paperback,Heligo Books,First Indian/UK Paperback Edition,True,"Confirmed via spine OCR ('ANATOMY OF A BREAKTHROUGH', 'Adam Alter', 'HELIGO'); excludes B00004/B00009/B00015/B00031 marked unidentified in report."
+B00008,9798892790475,paperback,Harvard Business Review Press,First Edition,True,"Confirmed via spine OCR ('Generative AI for Managers', 'Farri', 'Rosani'); note B00006 and B00026 were mislabeled in report.html and excluded."
+B00017,9781788706209,paperback,Heligo Books,First Indian/UK Paperback Edition,True,"Confirmed via spine OCR ('ANATOMY OF A BREAKTHROUGH', 'Adam Alter', 'HELIGO'); excludes B00004/B00009/B00015/B00031 marked unidentified in report."
+B00022,9780008498344,paperback,William Collins,Paperback Edition,True,"Confirmed via spine OCR ('Upshift', 'Ben Ramalingam'); 7 identified instances across frames 2-5."
+B00023,9780008498344,paperback,William Collins,Paperback Edition,True,"Confirmed via spine OCR ('Upshift', 'Ben Ramalingam'); 7 identified instances across frames 2-5."
+B00024,9781788706209,paperback,Heligo Books,First Indian/UK Paperback Edition,True,"Confirmed via spine OCR ('ANATOMY OF A BREAKTHROUGH', 'Adam Alter', 'HELIGO'); excludes B00004/B00009/B00015/B00031 marked unidentified in report."
+B00029,9780008498344,paperback,William Collins,Paperback Edition,True,"Confirmed via spine OCR ('Upshift', 'Ben Ramalingam'); 7 identified instances across frames 2-5."
+B00038,9780008498344,paperback,William Collins,Paperback Edition,True,"Confirmed via spine OCR ('Upshift', 'Ben Ramalingam'); 7 identified instances across frames 2-5."
+B00041,9780008498344,paperback,William Collins,Paperback Edition,True,"Confirmed via spine OCR ('Upshift', 'Ben Ramalingam'); 7 identified instances across frames 2-5."
+B00042,9780063341357,paperback,Harper Business,International Paperback Edition,True,Full title: The Power Code: More Joy. Less Ego. Maximum Impact for Women (and Everyone). Confirmed via spine OCR.
+B00044,9780008498344,paperback,William Collins,Paperback Edition,True,"Confirmed via spine OCR ('Upshift', 'Ben Ramalingam'); 7 identified instances across frames 2-5."
+B00047,9780008498344,paperback,William Collins,Paperback Edition,True,"Confirmed via spine OCR ('Upshift', 'Ben Ramalingam'); 7 identified instances across frames 2-5."
+B00076,9780143462484,paperback,Penguin Business,First Edition (2023),True,"Full title: Office Secrets: 50 Human Truths You Should Absolutely Know. Confirmed via spine OCR ('Office Secrets', 'Harish Bhat', 'PENGUIN BUSINESS')."
+B00080,9781847941497,paperback,Penguin Random House India,Indian Paperback Edition,True,Full title: Never Split the Difference: Negotiating as if Your Life Depended on It. Confirmed via spine OCR.
+B00081,9781847941497,paperback,Penguin Random House India,Indian Paperback Edition,True,Full title: Never Split the Difference: Negotiating as if Your Life Depended on It. Confirmed via spine OCR.
+B00085,9781847941497,paperback,Penguin Random House India,Indian Paperback Edition,True,Full title: Never Split the Difference: Negotiating as if Your Life Depended on It. Confirmed via spine OCR.
+B00086,9781447261131,paperback,Pan Macmillan,Paperback Edition,True,Full title: Talk Like TED: The 9 Public-Speaking Secrets of the World's Top Minds. Confirmed via spine OCR ('PAN').
+B00089,9780141019017,paperback,Penguin Books,Paperback Edition,True,Full title: Freakonomics: A Rogue Economist Explores the Hidden Side of Everything. Confirmed via spine OCR.
+B00093,9781447261131,paperback,Pan Macmillan,Paperback Edition,True,Full title: Talk Like TED: The 9 Public-Speaking Secrets of the World's Top Minds. Confirmed via spine OCR ('PAN').
+B00095,9781847941497,paperback,Penguin Random House India,Indian Paperback Edition,True,Full title: Never Split the Difference: Negotiating as if Your Life Depended on It. Confirmed via spine OCR.
+B00096,9781847941497,paperback,Penguin Random House India,Indian Paperback Edition,True,Full title: Never Split the Difference: Negotiating as if Your Life Depended on It. Confirmed via spine OCR.
+B00099,9780143462484,paperback,Penguin Business,First Edition (2023),True,"Full title: Office Secrets: 50 Human Truths You Should Absolutely Know. Confirmed via spine OCR ('Office Secrets', 'Harish Bhat', 'PENGUIN BUSINESS')."
+B00100,9781447261131,paperback,Pan Macmillan,Paperback Edition,True,Full title: Talk Like TED: The 9 Public-Speaking Secrets of the World's Top Minds. Confirmed via spine OCR ('PAN').
+B00104,9780143462484,paperback,Penguin Business,First Edition (2023),True,"Full title: Office Secrets: 50 Human Truths You Should Absolutely Know. Confirmed via spine OCR ('Office Secrets', 'Harish Bhat', 'PENGUIN BUSINESS')."
+B00105,9781847941497,paperback,Penguin Random House India,Indian Paperback Edition,True,Full title: Never Split the Difference: Negotiating as if Your Life Depended on It. Confirmed via spine OCR.
+B00106,9781847941497,paperback,Penguin Random House India,Indian Paperback Edition,True,Full title: Never Split the Difference: Negotiating as if Your Life Depended on It. Confirmed via spine OCR.
+B00107,9780143469261,paperback,Penguin Ananda,First Edition (2024),True,"Full title: The Inner Journey: Finding a Safe Space amidst Chaos. Confirmed via spine OCR ('THE INNER JOURNEY', 'VRAJA BIHARI DAS')."
+B00111,9780060548780,paperback,HarperBusiness,Collins Business Essentials Paperback,True,Full title: In Search of Excellence: Lessons from America's Best-Run Companies. Confirmed via spine OCR.
+B00112,9781529146516,paperback,Ebury Edge,First Edition (2023),True,"Full title: The Diary of a CEO: The 33 Laws of Business and Life. Confirmed via spine OCR ('THE DIARY OF A CEO', 'STEVEN BARTLETT')."
+B00116,9781529146516,paperback,Ebury Edge,First Edition (2023),True,"Full title: The Diary of a CEO: The 33 Laws of Business and Life. Confirmed via spine OCR ('THE DIARY OF A CEO', 'STEVEN BARTLETT')."
+B00118,9781529146516,paperback,Ebury Edge,First Edition (2023),True,"Full title: The Diary of a CEO: The 33 Laws of Business and Life. Confirmed via spine OCR ('THE DIARY OF A CEO', 'STEVEN BARTLETT')."

@@ -1,0 +1,462 @@
+{
+  "run_id": "20261130T033326Z",
+  "model": "gemini-3.6-flash",
+  "source_video": "20261128_173916_1_1.mp4",
+  "source_sha256": "07e06559090d5a86a48c76cfe0784d4a8667a2da4f3b7c5e76863f7b62bdeaad",
+  "sampling_interval_s": 1.0,
+  "frames": [
+    {
+      "frame_ref": "frame_000008.jpg",
+      "timestamp_s": 8.0,
+      "status": "success",
+      "books": [
+        {
+          "bbox": [
+            0,
+            0,
+            48,
+            810
+          ],
+          "title": "",
+          "author": "Maria Russo",
+          "spine_readability": "unreadable",
+          "confidence": 0.72
+        },
+        {
+          "bbox": [
+            0,
+            2,
+            196,
+            998
+          ],
+          "title": "How to RAISE a READER",
+          "author": "Pamela Paul, Maria Russo",
+          "spine_readability": "clear",
+          "confidence": 0.98
+        },
+        {
+          "bbox": [
+            147,
+            24,
+            305,
+            998
+          ],
+          "title": "TRAVELS IN THE OTHER PLACE",
+          "author": "PALLAVI AIYAR",
+          "spine_readability": "clear",
+          "confidence": 0.98
+        },
+        {
+          "bbox": [
+            263,
+            17,
+            431,
+            1000
+          ],
+          "title": "TRAVELS IN THE OTHER PLACE",
+          "author": "PALLAVI AIYAR",
+          "spine_readability": "clear",
+          "confidence": 0.98
+        },
+        {
+          "bbox": [
+            380,
+            75,
+            477,
+            998
+          ],
+          "title": "100 THINGS TO DO IN NEW YORK CITY BEFORE YOU DIE",
+          "author": "Workman",
+          "spine_readability": "clear",
+          "confidence": 0.97
+        },
+        {
+          "bbox": [
+            441,
+            71,
+            532,
+            998
+          ],
+          "title": "100 THINGS TO DO IN MIAMI BEFORE YOU DIE",
+          "author": "Workman",
+          "spine_readability": "clear",
+          "confidence": 0.97
+        },
+        {
+          "bbox": [
+            508,
+            67,
+            597,
+            998
+          ],
+          "title": "100 THINGS TO DO IN CHICAGO BEFORE YOU DIE",
+          "author": "Workman",
+          "spine_readability": "clear",
+          "confidence": 0.97
+        },
+        {
+          "bbox": [
+            564,
+            71,
+            680,
+            1000
+          ],
+          "title": "The Rumour of Calcutta: TOURISM, CHARITY AND THE POVERTY OF REPRESENTATION",
+          "author": "JOHN HUTNYK",
+          "spine_readability": "clear",
+          "confidence": 0.98
+        },
+        {
+          "bbox": [
+            655,
+            80,
+            781,
+            1000
+          ],
+          "title": "NATIONAL GEOGRAPHIC TRAVELER vienna",
+          "author": "Workman",
+          "spine_readability": "clear",
+          "confidence": 0.98
+        },
+        {
+          "bbox": [
+            753,
+            76,
+            887,
+            1000
+          ],
+          "title": "NATIONAL GEOGRAPHIC TRAVELER the mediterranean",
+          "author": "Workman",
+          "spine_readability": "clear",
+          "confidence": 0.98
+        },
+        {
+          "bbox": [
+            864,
+            73,
+            1000,
+            1000
+          ],
+          "title": "NATIONAL GEOGRAPHIC TRAVELER Japan",
+          "author": "Workman",
+          "spine_readability": "clear",
+          "confidence": 0.98
+        }
+      ]
+    },
+    {
+      "frame_ref": "frame_000009.jpg",
+      "timestamp_s": 9.0,
+      "status": "success",
+      "books": [
+        {
+          "bbox": [
+            0,
+            126,
+            68,
+            960
+          ],
+          "title": "NATIONAL GEOGRAPHIC TRAVELER",
+          "author": "",
+          "spine_readability": "clear",
+          "confidence": 0.95
+        },
+        {
+          "bbox": [
+            52,
+            131,
+            196,
+            959
+          ],
+          "title": "NATIONAL GEOGRAPHIC TRAVELER Japan",
+          "author": "",
+          "spine_readability": "clear",
+          "confidence": 0.98
+        },
+        {
+          "bbox": [
+            178,
+            203,
+            303,
+            954
+          ],
+          "title": "LEVISON WOOD WALKING THE HIMALAYAS",
+          "author": "LEVISON WOOD",
+          "spine_readability": "clear",
+          "confidence": 0.98
+        },
+        {
+          "bbox": [
+            292,
+            271,
+            370,
+            938
+          ],
+          "title": "AUSTRALIA",
+          "author": "",
+          "spine_readability": "clear",
+          "confidence": 0.98
+        },
+        {
+          "bbox": [
+            359,
+            275,
+            427,
+            933
+          ],
+          "title": "POCKET ROUGH GUIDE ROME",
+          "author": "",
+          "spine_readability": "clear",
+          "confidence": 0.95
+        },
+        {
+          "bbox": [
+            419,
+            274,
+            487,
+            933
+          ],
+          "title": "POCKET ROUGH GUIDE NEW YORK CITY",
+          "author": "",
+          "spine_readability": "clear",
+          "confidence": 0.95
+        },
+        {
+          "bbox": [
+            480,
+            420,
+            578,
+            940
+          ],
+          "title": "THE LITTLE BOOK OF LONDON",
+          "author": "",
+          "spine_readability": "clear",
+          "confidence": 0.98
+        },
+        {
+          "bbox": [
+            574,
+            421,
+            668,
+            938
+          ],
+          "title": "THE LITTLE BOOK OF LONDON",
+          "author": "",
+          "spine_readability": "clear",
+          "confidence": 0.98
+        },
+        {
+          "bbox": [
+            661,
+            447,
+            705,
+            928
+          ],
+          "title": "MINI MAP + GUIDE BERLIN",
+          "author": "",
+          "spine_readability": "clear",
+          "confidence": 0.95
+        },
+        {
+          "bbox": [
+            700,
+            447,
+            755,
+            928
+          ],
+          "title": "MINI MAP + GUIDE ROME",
+          "author": "",
+          "spine_readability": "clear",
+          "confidence": 0.95
+        },
+        {
+          "bbox": [
+            746,
+            447,
+            810,
+            927
+          ],
+          "title": "MINI MAP + GUIDE PRAGUE",
+          "author": "",
+          "spine_readability": "clear",
+          "confidence": 0.95
+        },
+        {
+          "bbox": [
+            790,
+            446,
+            865,
+            926
+          ],
+          "title": "MINI MAP + GUIDE ROME",
+          "author": "",
+          "spine_readability": "clear",
+          "confidence": 0.95
+        },
+        {
+          "bbox": [
+            840,
+            497,
+            932,
+            925
+          ],
+          "title": "100 REASONS TO PANIC ABOUT DOING YOGA",
+          "author": "",
+          "spine_readability": "clear",
+          "confidence": 0.95
+        },
+        {
+          "bbox": [
+            786,
+            86,
+            1000,
+            946
+          ],
+          "title": "",
+          "author": "",
+          "spine_readability": "unreadable",
+          "confidence": 0.9
+        }
+      ]
+    },
+    {
+      "frame_ref": "frame_000010.jpg",
+      "timestamp_s": 10.0,
+      "status": "success",
+      "books": [
+        {
+          "bbox": [
+            2,
+            276,
+            108,
+            922
+          ],
+          "title": "POCKET ROUGH GUIDE NEW YORK CITY",
+          "author": "null",
+          "spine_readability": "clear",
+          "confidence": 0.95
+        },
+        {
+          "bbox": [
+            53,
+            417,
+            150,
+            926
+          ],
+          "title": "THE LITTLE BOOK OF LONDON",
+          "author": "null",
+          "spine_readability": "clear",
+          "confidence": 0.95
+        },
+        {
+          "bbox": [
+            147,
+            417,
+            245,
+            921
+          ],
+          "title": "THE LITTLE BOOK OF LONDON",
+          "author": "null",
+          "spine_readability": "clear",
+          "confidence": 0.95
+        },
+        {
+          "bbox": [
+            239,
+            442,
+            298,
+            911
+          ],
+          "title": "MINI MAP + GUIDE BERLIN",
+          "author": "null",
+          "spine_readability": "clear",
+          "confidence": 0.95
+        },
+        {
+          "bbox": [
+            287,
+            442,
+            349,
+            908
+          ],
+          "title": "MINI MAP + GUIDE ROME",
+          "author": "null",
+          "spine_readability": "clear",
+          "confidence": 0.95
+        },
+        {
+          "bbox": [
+            333,
+            442,
+            401,
+            906
+          ],
+          "title": "MINI MAP + GUIDE PRAGUE",
+          "author": "null",
+          "spine_readability": "clear",
+          "confidence": 0.95
+        },
+        {
+          "bbox": [
+            378,
+            443,
+            458,
+            904
+          ],
+          "title": "MINI MAP + GUIDE ROME",
+          "author": "null",
+          "spine_readability": "clear",
+          "confidence": 0.95
+        },
+        {
+          "bbox": [
+            426,
+            492,
+            517,
+            899
+          ],
+          "title": "100 REASONS TO PANIC ABOUT DOING YOGA",
+          "author": "null",
+          "spine_readability": "clear",
+          "confidence": 0.95
+        },
+        {
+          "bbox": [
+            433,
+            95,
+            712,
+            922
+          ],
+          "title": "A WONDERLAND OF WORDS",
+          "author": "SHASHI THAROOR",
+          "spine_readability": "clear",
+          "confidence": 0.98
+        },
+        {
+          "bbox": [
+            634,
+            107,
+            874,
+            911
+          ],
+          "title": "A WONDERLAND OF WORDS",
+          "author": "SHASHI THAROOR",
+          "spine_readability": "clear",
+          "confidence": 0.98
+        },
+        {
+          "bbox": [
+            804,
+            114,
+            1000,
+            903
+          ],
+          "title": "Father tongue, motherland",
+          "author": "PEGGY MOHAN",
+          "spine_readability": "clear",
+          "confidence": 0.98
+        }
+      ]
+    }
+  ]
+}

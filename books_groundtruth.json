@@ -1,0 +1,602 @@
+[
+  {
+    "book_id": "B001",
+    "isbn": "9789357029049",
+    "title": "Lead Like Carnegie",
+    "author": "Dale Carnegie",
+    "mrp": 250,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B002",
+    "isbn": "9788129141897",
+    "title": "Have Your Way",
+    "author": "Richie Kasper",
+    "mrp": 295,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B003",
+    "isbn": "9780063341357",
+    "title": "The Power Code",
+    "author": "Katty Kay and Claire Shipman",
+    "mrp": 499,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B004",
+    "isbn": "9780008637132",
+    "title": "Upshift",
+    "author": "Ben Ramalingam",
+    "mrp": 599,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B005",
+    "isbn": "9789353452254",
+    "title": "Break Point: The Crisis of the Middle Class and the Future of Work",
+    "author": "Saurabh Mukherjea",
+    "mrp": 799,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B006",
+    "isbn": "9781788706209",
+    "title": "Anatomy of a Breakthrough",
+    "author": "Adam Alter",
+    "mrp": 599,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B007",
+    "isbn": "9789369897193",
+    "title": "The S.I.S. Story",
+    "author": "Ravindra Kishore Sinha",
+    "mrp": 699,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B008",
+    "isbn": "9780143456476",
+    "title": "Multibagger Stocks: How to multiply wealth in the share market",
+    "author": "Prasenjit Paul",
+    "mrp": 399,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B009",
+    "isbn": "9789349358706",
+    "title": "Trade Like a Monk",
+    "author": "Harneet Singh Kharbanda",
+    "mrp": 399,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B010",
+    "isbn": "9789355432414",
+    "title": "Breakout Trading 2.0",
+    "author": "Indrazith Shantharaj",
+    "mrp": 399,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B011",
+    "isbn": "9789353451615",
+    "title": "Shark Tank India",
+    "author": "Prerana Lidhoo",
+    "mrp": 399,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B012",
+    "isbn": "9781399830577",
+    "title": "7 Lessons in Strategy",
+    "author": "Stephen Berry",
+    "mrp": 299,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B013",
+    "isbn": "9781399830591",
+    "title": "7 Lessons in Time Management",
+    "author": "Robert Ashton",
+    "mrp": 299,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B014",
+    "isbn": "9781399830539",
+    "title": "7 Lessons in Customer Care",
+    "author": "Di McLanachan",
+    "mrp": 299,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B015",
+    "isbn": "9781399830119",
+    "title": "7 Lessons in Leadership",
+    "author": "Carol O'Connor",
+    "mrp": 299,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B016",
+    "isbn": "9781399830553",
+    "title": "7 Lessons in Persuasion and Influence",
+    "author": "Di McLanachan",
+    "mrp": 299,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B017",
+    "isbn": "9781399830140",
+    "title": "7 Lessons in Team Leading Teams",
+    "author": "Nigel Cumberland",
+    "mrp": 299,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B018",
+    "isbn": "9781399830676",
+    "title": "7 Lessons in Marketing",
+    "author": "Eric Davies",
+    "mrp": 299,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B019",
+    "isbn": "9789357021296",
+    "title": "Make Your Mark in the Workspace",
+    "author": "James Espey",
+    "mrp": 295,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B020",
+    "isbn": "9788119727605",
+    "title": "The Claude Handbook",
+    "author": "Nirmal Chhabria",
+    "mrp": 795,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B021",
+    "isbn": "9781847940421",
+    "title": "How the mighty fall and why some companies never give in",
+    "author": "Jim Collins",
+    "mrp": 1399,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B022",
+    "isbn": "9781400243983",
+    "title": "Don't Start a Side Hustle",
+    "author": "Brian Page",
+    "mrp": 499,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B023",
+    "isbn": "9780143480617",
+    "title": "LeanSpark",
+    "author": "Jaideep, Priyank and Mukesh",
+    "mrp": 499,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B024",
+    "isbn": "9780143481935",
+    "title": "The Founder Manual",
+    "author": "Utsav Somani",
+    "mrp": 699,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B025",
+    "isbn": "9789348098849",
+    "title": "Swing Trading",
+    "author": "Harneet Singh Kharbanda",
+    "mrp": 499,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B026",
+    "isbn": "9789373170107",
+    "title": "More Than Money",
+    "author": "Vipul Rikhi",
+    "mrp": 399,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B027",
+    "isbn": "9788195996971",
+    "title": "The Economy Class Founder",
+    "author": "Manasij Ganguli",
+    "mrp": 399,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B028",
+    "isbn": "9780143455042",
+    "title": "Investonomy",
+    "author": "Pranjal Kamra",
+    "mrp": 399,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B029",
+    "isbn": "9788119153985",
+    "title": "Breakout Trading Made Easy",
+    "author": "Sunil Gurjar",
+    "mrp": 499,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B030",
+    "isbn": "9789349358928",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "mrp": 450,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B031",
+    "isbn": "9789347027277",
+    "title": "The Art of War for Stock Market Investors",
+    "author": "Pravinkumar Padalkar",
+    "mrp": 499,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B032",
+    "isbn": "9789352779390",
+    "title": "Let's Talk Money",
+    "author": "Monika Halan",
+    "mrp": 399,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B033",
+    "isbn": "9789355434517",
+    "title": "Price Action Trading",
+    "author": "Indrazith Shantharaj",
+    "mrp": 299,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B034",
+    "isbn": "9788195673384",
+    "title": "Videsi Visista Kathegalu",
+    "author": "H. R. Chandravadana Rao",
+    "mrp": 220,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B035",
+    "isbn": "9789357762632",
+    "title": "Pennar",
+    "author": "Ganesha Bharadwaj",
+    "mrp": 299,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B036",
+    "isbn": "9789361130168",
+    "title": "The Shortest History of Delhi",
+    "author": "John Zubrzycki",
+    "mrp": 599,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B037",
+    "isbn": "9789361136238",
+    "title": "The Shortest History of Isarel and Palestine",
+    "author": "Michael Scott-Baumann",
+    "mrp": 599,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B038",
+    "isbn": "9788198910493",
+    "title": "India Inquizzitive",
+    "author": "Kumar Varun",
+    "mrp": 599,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B039",
+    "isbn": "9789356996557",
+    "title": "Revolutionaries",
+    "author": "Sanjeev Sanyal",
+    "mrp": 499,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B040",
+    "isbn": "9781439149959",
+    "title": "The Lessons of History",
+    "author": "Will and Ariel Durant",
+    "mrp": 499,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B041",
+    "isbn": "9789376462827",
+    "title": "Hey Ram! An Authentic Investigation of the Gandhi Murder Case",
+    "author": "Prakhar Shrivastava",
+    "mrp": 795,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B042",
+    "isbn": "9789365695960",
+    "title": "Robin Hood of Kathiawar and Other Extraordinary Stories from India's Freedom Movement",
+    "author": "The Paperclip",
+    "mrp": 499,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B043",
+    "isbn": "9781037220845",
+    "title": "Battle The Movements that Tranformed Warfare from Ancient Greece to Ukraine",
+    "author": "Iain MacGregor",
+    "mrp": 799,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B044",
+    "isbn": "9780807054062",
+    "title": "White Borders",
+    "author": "Reece Jones",
+    "mrp": 899,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B045",
+    "isbn": "9781101972670",
+    "title": "Winners Take All",
+    "author": "Anand Giridharadas",
+    "mrp": 16.0,
+    "currency": "USD"
+  },
+  {
+    "book_id": "B046",
+    "isbn": "9789362054456",
+    "title": "Ten Myths About Israel",
+    "author": "Ilan Pappe",
+    "mrp": 399,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B047",
+    "isbn": "9789369522743",
+    "title": "India Liberated",
+    "author": "Bidyut Chakrabarty",
+    "mrp": 699,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B048",
+    "isbn": "9789356403598",
+    "title": "The Eight Per Cent Solution",
+    "author": "Nikhil Gupta",
+    "mrp": 699,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B049",
+    "isbn": "9789354359699",
+    "title": "Caged Tiger",
+    "author": "Subhashish Bhadra",
+    "mrp": null,
+    "currency": null
+  },
+  {
+    "book_id": "B050",
+    "isbn": "9781800755390",
+    "title": "A Forever War",
+    "author": "Colin Shindler",
+    "mrp": 850,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B051",
+    "isbn": "9789379575487",
+    "title": "Advantage India",
+    "author": "Anil Antony",
+    "mrp": 795,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B052",
+    "isbn": "9789356407008",
+    "title": "Dying to Serve",
+    "author": "Maria Rashid",
+    "mrp": 699,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B053",
+    "isbn": "9781805228677",
+    "title": "What Happened to Liberal Democracy",
+    "author": "Daron Acemoğlu",
+    "mrp": 799,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B054",
+    "isbn": "9781805225447",
+    "title": "What if we got AI right?",
+    "author": "Eleanor Drage",
+    "mrp": 599,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B055",
+    "isbn": "9780670096626",
+    "title": "A little book of India",
+    "author": "Ruskin Bond",
+    "mrp": 299,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B056",
+    "isbn": "9789393986054",
+    "title": "Independence Day A People's History",
+    "author": "Veena Venugopal",
+    "mrp": 599,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B057",
+    "isbn": "9789393986320",
+    "title": "Our Freedoms Essays and stories from India's best writers",
+    "author": "Nilanjana S. Roy",
+    "mrp": 499,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B058",
+    "isbn": "9789355207913",
+    "title": "Iconic Indians",
+    "author": "Sanjeev Sanyal and Rajesh Singh",
+    "mrp": 495,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B059",
+    "isbn": "9789387693234",
+    "title": "Infinite Variety A History of Desire in India",
+    "author": "Madhavi Menon",
+    "mrp": 599,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B060",
+    "isbn": "9781788165365",
+    "title": "Mountain Tales",
+    "author": "Saumya Roy",
+    "mrp": 699,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B061",
+    "isbn": "9789383064656",
+    "title": "An Era of Darkness The British Empire in India",
+    "author": "Shashi Tharoor",
+    "mrp": 899,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B062",
+    "isbn": "9789391047764",
+    "title": "The Assamese A Protrait of a Community",
+    "author": "Sangeeta Barooah Pisharoty",
+    "mrp": 999,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B063",
+    "isbn": "9781911622710",
+    "title": "Wild Words",
+    "author": "Kate Hodges",
+    "mrp": 499,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B064",
+    "isbn": "9781906761882",
+    "title": "In Other Words An Illustrated Miscellany of the World's most intriguing words and phrases",
+    "author": "Christopher J. Moore",
+    "mrp": 499,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B065",
+    "isbn": "9780143480822",
+    "title": "Early Urdu Literary Culture and History",
+    "author": "Shamsur Rahman Faruqi",
+    "mrp": 699,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B066",
+    "isbn": "9780670099740",
+    "title": "Father Tongue",
+    "author": "Peggy Mohan",
+    "mrp": 699,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B067",
+    "isbn": "9788119635535",
+    "title": "A Wonderland of Words",
+    "author": "Shashi Tharoor",
+    "mrp": 999,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B068",
+    "isbn": "9781426218293",
+    "title": "National Geographic Traveler: Japan",
+    "author": null,
+    "mrp": 1499,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B069",
+    "isbn": "9781426214639",
+    "title": "National Geographic Traveler: The Mediterranean",
+    "author": null,
+    "mrp": 1499,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B070",
+    "isbn": "9781426208577",
+    "title": "National Geographic Traveler: Vienna",
+    "author": null,
+    "mrp": 1299,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B071",
+    "isbn": "9789356405295",
+    "title": "The Rumour of Calcutta",
+    "author": "John Hutnyk",
+    "mrp": 699,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B072",
+    "isbn": "9781681060231",
+    "title": "100 Things to Do in Chicago Before You Die",
+    "author": "Molly Page",
+    "mrp": 667,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B073",
+    "isbn": "9781681061894",
+    "title": "100 Things to Do in Miami Before You Die",
+    "author": "Roxanne Vargas and Maruchi Mendez",
+    "mrp": 399,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B074",
+    "isbn": "9781681061788",
+    "title": "100 Things to Do in New York City Before You Die",
+    "author": "Evelyn Kanter",
+    "mrp": 499,
+    "currency": "INR"
+  },
+  {
+    "book_id": "B075",
+    "isbn": "9789371974950",
+    "title": "Travels in the other place",
+    "author": "Pallavi Aiyar",
+    "mrp": 599,
+    "currency": "INR"
+  }
+]

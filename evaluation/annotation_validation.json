@@ -1,0 +1,25 @@
+{
+  "annotation_file": "/mnt/data/work_v3/insurance_claim_live_agent_team/evaluation/book_annotations_rotated.json",
+  "frames_annotated": 10,
+  "book_boxes": 102,
+  "per_frame_book_box_counts": {
+    "frame_000017.jpg": 7,
+    "frame_000016.jpg": 7,
+    "frame_000015.jpg": 6,
+    "frame_000014.jpg": 12,
+    "frame_000013.jpg": 12,
+    "frame_000012.jpg": 10,
+    "frame_000011.jpg": 11,
+    "frame_000010.jpg": 12,
+    "frame_000009.jpg": 14,
+    "frame_000008.jpg": 11
+  },
+  "rotation_degrees": {
+    "min": 0.0,
+    "max": 359.92,
+    "non_zero_count": 87
+  },
+  "issue_count": 0,
+  "issues": [],
+  "note": "Structural validation only; it cannot determine whether boxes correctly enclose the real books or whether annotations are semantically complete."
+}

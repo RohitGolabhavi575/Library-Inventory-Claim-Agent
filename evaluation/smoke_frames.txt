@@ -1,0 +1,4 @@
+# Three annotated frames for a low-cost smoke test
+frame_000008.jpg
+frame_000009.jpg
+frame_000010.jpg

@@ -1,0 +1,1356 @@
+{
+  "sweep": {
+    "id": "d2ae31fea89f4fbeb9a94215c9b0913d",
+    "captured_at": "2026-11-30T18:07:24.002386+00:00",
+    "device": "",
+    "duration_s": 11.215,
+    "country": "IN",
+    "currency": "INR"
+  },
+  "room": {
+    "length_m": null,
+    "width_m": null,
+    "height_m": null,
+    "floor_area_m2": null,
+    "wall_area_m2": null,
+    "shelved_wall_area_m2": null,
+    "scale_method": "",
+    "confidence": null
+  },
+  "books": [
+    {
+      "id": "B00003",
+      "shelf": "",
+      "position": 3,
+      "frame_ref": "frame_000000.jpg",
+      "status": "identified",
+      "title": "Anatomy of a Breakthrough",
+      "author": "Adam Alter",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9844,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00006",
+      "shelf": "",
+      "position": 6,
+      "frame_ref": "frame_000000.jpg",
+      "status": "identified",
+      "title": "HBR Guide to Emotional Intelligence",
+      "author": "HBR",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.7535,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00008",
+      "shelf": "",
+      "position": 8,
+      "frame_ref": "frame_000000.jpg",
+      "status": "identified",
+      "title": "HBR Guide to Generative AI for Managers",
+      "author": "Elisa Farri, Gabriele Rosani",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.7422,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00017",
+      "shelf": "",
+      "position": 14,
+      "frame_ref": "frame_000002.jpg",
+      "status": "identified",
+      "title": "Anatomy of a Breakthrough",
+      "author": "Adam Alter",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9823,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00022",
+      "shelf": "",
+      "position": 19,
+      "frame_ref": "frame_000002.jpg",
+      "status": "identified",
+      "title": "Upshift",
+      "author": "Ben Ramalingam",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9852,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00023",
+      "shelf": "",
+      "position": 20,
+      "frame_ref": "frame_000002.jpg",
+      "status": "identified",
+      "title": "Upshift",
+      "author": "Ben Ramalingam",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.988,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00024",
+      "shelf": "",
+      "position": 21,
+      "frame_ref": "frame_000003.jpg",
+      "status": "identified",
+      "title": "Anatomy of a Breakthrough",
+      "author": "Adam Alter",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9835,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00026",
+      "shelf": "",
+      "position": 23,
+      "frame_ref": "frame_000003.jpg",
+      "status": "identified",
+      "title": "HBR Guide to Emotional Intelligence",
+      "author": "HBR",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.752,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00029",
+      "shelf": "",
+      "position": 25,
+      "frame_ref": "frame_000003.jpg",
+      "status": "identified",
+      "title": "Upshift",
+      "author": "Ben Ramalingam",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9852,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00038",
+      "shelf": "",
+      "position": 32,
+      "frame_ref": "frame_000004.jpg",
+      "status": "identified",
+      "title": "Upshift",
+      "author": "Ben Ramalingam",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9024,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00041",
+      "shelf": "",
+      "position": 34,
+      "frame_ref": "frame_000004.jpg",
+      "status": "identified",
+      "title": "Upshift",
+      "author": "Ben Ramalingam",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9852,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00042",
+      "shelf": "",
+      "position": 35,
+      "frame_ref": "frame_000005.jpg",
+      "status": "identified",
+      "title": "Power Code",
+      "author": "Katty Kay, Claire Shipman",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9846,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00044",
+      "shelf": "",
+      "position": 37,
+      "frame_ref": "frame_000005.jpg",
+      "status": "identified",
+      "title": "Upshift",
+      "author": "Ben Ramalingam",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9852,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00047",
+      "shelf": "",
+      "position": 40,
+      "frame_ref": "frame_000005.jpg",
+      "status": "identified",
+      "title": "Upshift",
+      "author": "Ben Ramalingam",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9871,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00076",
+      "shelf": "",
+      "position": 69,
+      "frame_ref": "frame_000008.jpg",
+      "status": "identified",
+      "title": "Office Secrets",
+      "author": "Harish Bhat",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.99,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00080",
+      "shelf": "",
+      "position": 73,
+      "frame_ref": "frame_000008.jpg",
+      "status": "identified",
+      "title": "Never Split the Difference",
+      "author": "Chris Voss, Tahl Raz",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9855,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00081",
+      "shelf": "",
+      "position": 74,
+      "frame_ref": "frame_000008.jpg",
+      "status": "identified",
+      "title": "Never Split the Difference",
+      "author": "Chris Voss, Tahl Raz",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9851,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00085",
+      "shelf": "",
+      "position": 78,
+      "frame_ref": "frame_000008.jpg",
+      "status": "identified",
+      "title": "Never Split the Difference",
+      "author": "Chris Voss, Tahl Raz",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9853,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00086",
+      "shelf": "",
+      "position": 79,
+      "frame_ref": "frame_000008.jpg",
+      "status": "identified",
+      "title": "Talk Like TED",
+      "author": "Carmine Gallo",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.8505,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00089",
+      "shelf": "",
+      "position": 82,
+      "frame_ref": "frame_000009.jpg",
+      "status": "identified",
+      "title": "Freakonomics",
+      "author": "Steven D. Levitt, Stephen J. Dubner",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9083,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00093",
+      "shelf": "",
+      "position": 86,
+      "frame_ref": "frame_000009.jpg",
+      "status": "identified",
+      "title": "Talk Like TED",
+      "author": "Carmine Gallo",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.8505,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00095",
+      "shelf": "",
+      "position": 88,
+      "frame_ref": "frame_000009.jpg",
+      "status": "identified",
+      "title": "Never Split the Difference",
+      "author": "Chris Voss, Tahl Raz",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9842,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00096",
+      "shelf": "",
+      "position": 89,
+      "frame_ref": "frame_000009.jpg",
+      "status": "identified",
+      "title": "Never Split the Difference",
+      "author": "Chris Voss, Tahl Raz",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9853,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00099",
+      "shelf": "",
+      "position": 92,
+      "frame_ref": "frame_000009.jpg",
+      "status": "identified",
+      "title": "Office Secrets",
+      "author": "Harish Bhat",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9886,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00100",
+      "shelf": "",
+      "position": 93,
+      "frame_ref": "frame_000009.jpg",
+      "status": "identified",
+      "title": "Talk Like TED",
+      "author": "Carmine Gallo",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.986,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00104",
+      "shelf": "",
+      "position": 97,
+      "frame_ref": "frame_000010.jpg",
+      "status": "identified",
+      "title": "Office Secrets",
+      "author": "Harish Bhat",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9875,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00105",
+      "shelf": "",
+      "position": 98,
+      "frame_ref": "frame_000010.jpg",
+      "status": "identified",
+      "title": "Never Split the Difference",
+      "author": "Chris Voss, Tahl Raz",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9739,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00106",
+      "shelf": "",
+      "position": 99,
+      "frame_ref": "frame_000010.jpg",
+      "status": "identified",
+      "title": "Never Split the Difference",
+      "author": "Chris Voss, Tahl Raz",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9442,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00107",
+      "shelf": "",
+      "position": 100,
+      "frame_ref": "frame_000010.jpg",
+      "status": "identified",
+      "title": "Inner Journey",
+      "author": "Vraja Bihari Das",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9069,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00111",
+      "shelf": "",
+      "position": 104,
+      "frame_ref": "frame_000011.jpg",
+      "status": "identified",
+      "title": "In Search of Excellence",
+      "author": "Thomas J. Peters, Robert H. Waterman",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9844,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00112",
+      "shelf": "",
+      "position": 105,
+      "frame_ref": "frame_000011.jpg",
+      "status": "identified",
+      "title": "The Diary of a CEO",
+      "author": "Steven Bartlett",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9865,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00116",
+      "shelf": "",
+      "position": 109,
+      "frame_ref": "frame_000011.jpg",
+      "status": "identified",
+      "title": "The Diary of a CEO",
+      "author": "Steven Bartlett",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9847,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    },
+    {
+      "id": "B00118",
+      "shelf": "",
+      "position": 111,
+      "frame_ref": "frame_000011.jpg",
+      "status": "identified",
+      "title": "The Diary of a CEO",
+      "author": "Steven Bartlett",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": null,
+      "spine_thickness_cm": null,
+      "id_confidence": 0.9851,
+      "replacement_cost": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "converted": false
+      },
+      "used_value": {
+        "amount": null,
+        "source": "",
+        "url": "",
+        "retrieved_at": "",
+        "condition_assumed": ""
+      }
+    }
+  ],
+  "items": [],
+  "totals": {
+    "book_count": 33,
+    "books_identified": 33,
+    "books_unidentified": 0,
+    "shelf_run_m": null,
+    "books_replacement_cost": null,
+    "books_used_value": null,
+    "items_replacement_cost_low": 0,
+    "items_replacement_cost_high": 0,
+    "excluded_from_totals": 33
+  },
+  "review_queue": [
+    {
+      "ref_id": "B00003",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00003",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00003",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00006",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00006",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00006",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00008",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00008",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00008",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00017",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00017",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00017",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00022",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00022",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00022",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00023",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00023",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00023",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00024",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00024",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00024",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00026",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00026",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00026",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00029",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00029",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00029",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00038",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00038",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00038",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00041",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00041",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00041",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00042",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00042",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00042",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00044",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00044",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00044",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00047",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00047",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00047",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00076",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00076",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00076",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00080",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00080",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00080",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00081",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00081",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00081",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00085",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00085",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00085",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00086",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00086",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00086",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00089",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00089",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00089",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00093",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00093",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00093",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00095",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00095",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00095",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00096",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00096",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00096",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00099",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00099",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00099",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00100",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00100",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00100",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00104",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00104",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00104",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00105",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00105",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00105",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00106",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00106",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00106",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00107",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00107",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00107",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00111",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00111",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00111",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00112",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00112",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00112",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00116",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00116",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00116",
+      "reason": "No verified used-market offer."
+    },
+    {
+      "ref_id": "B00118",
+      "reason": "Exact physical edition and ISBN are unverified."
+    },
+    {
+      "ref_id": "B00118",
+      "reason": "No verified ISBN-linked replacement price source."
+    },
+    {
+      "ref_id": "B00118",
+      "reason": "No verified used-market offer."
+    }
+  ]
+}

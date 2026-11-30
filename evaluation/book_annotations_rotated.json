@@ -1,0 +1,1642 @@
+[
+  {
+    "data": {
+      "image": "/data/local-files/?d=development_frames/frame_000017.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 6.3,
+              "y": 4.8,
+              "width": 10.91,
+              "height": 81.54,
+              "rotation": 3.31,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 17.3,
+              "y": 4.8,
+              "width": 11.04,
+              "height": 83.17,
+              "rotation": 7.27,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 28.5,
+              "y": 6.2,
+              "width": 14.54,
+              "height": 82.81,
+              "rotation": 6.37,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 44.8,
+              "y": 8.2,
+              "width": 11.43,
+              "height": 82.57,
+              "rotation": 6.75,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 58.5,
+              "y": 14.5,
+              "width": 24.32,
+              "height": 77.4,
+              "rotation": 5.81,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 83.2,
+              "y": 14.6,
+              "width": 12.83,
+              "height": 79.27,
+              "rotation": 5.51,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 96.3,
+              "y": 16.0,
+              "width": 3.71,
+              "height": 78.84,
+              "rotation": 5.32,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=development_frames/frame_000016.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 7.0,
+              "y": 8.8,
+              "width": 10.21,
+              "height": 77.88,
+              "rotation": 3.85,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 17.3,
+              "y": 8.8,
+              "width": 10.02,
+              "height": 78.62,
+              "rotation": 4.25,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 27.5,
+              "y": 9.8,
+              "width": 13.52,
+              "height": 78.55,
+              "rotation": 3.54,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 42.5,
+              "y": 11.8,
+              "width": 10.71,
+              "height": 77.65,
+              "rotation": 4.58,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 55.5,
+              "y": 16.0,
+              "width": 22.31,
+              "height": 74.74,
+              "rotation": 4.58,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 78.2,
+              "y": 15.8,
+              "width": 11.61,
+              "height": 76.13,
+              "rotation": 3.37,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 90.0,
+              "y": 16.8,
+              "width": 10.01,
+              "height": 76.08,
+              "rotation": 2.7,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=development_frames/frame_000015.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 0.0,
+              "y": 27.8,
+              "width": 5.8,
+              "height": 62.0,
+              "rotation": 359.86,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 6.0,
+              "y": 27.8,
+              "width": 13.6,
+              "height": 62.0,
+              "rotation": 359.66,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 19.7,
+              "y": 27.8,
+              "width": 1.9,
+              "height": 62.0,
+              "rotation": 359.86,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 64.5,
+              "y": 8.2,
+              "width": 10.7,
+              "height": 82.6,
+              "rotation": 0.16,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 75.3,
+              "y": 9.2,
+              "width": 15.5,
+              "height": 82.0,
+              "rotation": 0.0,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 91.0,
+              "y": 11.4,
+              "width": 9.0,
+              "height": 80.2,
+              "rotation": 359.89,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=development_frames/frame_000014.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 0.0,
+              "y": 31.2,
+              "width": 9.52,
+              "height": 48.21,
+              "rotation": 358.67,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 9.6,
+              "y": 30.8,
+              "width": 11.63,
+              "height": 47.89,
+              "rotation": 356.43,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 21.4,
+              "y": 31.5,
+              "width": 10.62,
+              "height": 46.4,
+              "rotation": 356.31,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 32.2,
+              "y": 31.0,
+              "width": 10.42,
+              "height": 46.1,
+              "rotation": 356.29,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 42.8,
+              "y": 30.0,
+              "width": 6.81,
+              "height": 46.3,
+              "rotation": 356.3,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 49.8,
+              "y": 29.7,
+              "width": 7.01,
+              "height": 46.19,
+              "rotation": 356.48,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 83.5,
+              "y": 17.5,
+              "width": 1.3,
+              "height": 57.31,
+              "rotation": 359.03,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 84.0,
+              "y": 16.0,
+              "width": 10.0,
+              "height": 58.58,
+              "rotation": 357.08,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 94.0,
+              "y": 17.0,
+              "width": 6.0,
+              "height": 57.26,
+              "rotation": 357.38,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 47.2,
+              "y": 85.2,
+              "width": 9.35,
+              "height": 14.88,
+              "rotation": 354.24,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 85.2,
+              "y": 88.2,
+              "width": 7.6,
+              "height": 11.8,
+              "rotation": 359.28,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 93.0,
+              "y": 87.8,
+              "width": 7.0,
+              "height": 12.2,
+              "rotation": 359.3,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=development_frames/frame_000013.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 0.0,
+              "y": 21.8,
+              "width": 3.0,
+              "height": 56.4,
+              "rotation": 359.85,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 3.1,
+              "y": 21.8,
+              "width": 6.7,
+              "height": 56.26,
+              "rotation": 357.41,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 9.9,
+              "y": 21.8,
+              "width": 6.6,
+              "height": 55.76,
+              "rotation": 357.39,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 16.6,
+              "y": 21.8,
+              "width": 6.3,
+              "height": 55.46,
+              "rotation": 357.3,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 23.0,
+              "y": 21.8,
+              "width": 6.2,
+              "height": 55.07,
+              "rotation": 357.2,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 29.3,
+              "y": 24.0,
+              "width": 12.5,
+              "height": 52.68,
+              "rotation": 356.91,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 41.9,
+              "y": 23.8,
+              "width": 12.5,
+              "height": 52.31,
+              "rotation": 356.24,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 54.6,
+              "y": 25.0,
+              "width": 11.0,
+              "height": 50.32,
+              "rotation": 356.09,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 65.8,
+              "y": 24.8,
+              "width": 10.8,
+              "height": 49.89,
+              "rotation": 356.57,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 76.8,
+              "y": 24.4,
+              "width": 8.4,
+              "height": 49.66,
+              "rotation": 357.07,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 85.3,
+              "y": 24.2,
+              "width": 7.9,
+              "height": 49.36,
+              "rotation": 357.23,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 68.5,
+              "y": 82.8,
+              "width": 13.74,
+              "height": 17.29,
+              "rotation": 354.3,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=development_frames/frame_000012.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 0.0,
+              "y": 0.0,
+              "width": 9.5,
+              "height": 84.5,
+              "rotation": 0.0,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 9.8,
+              "y": 0.0,
+              "width": 17.4,
+              "height": 83.82,
+              "rotation": 358.62,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 27.4,
+              "y": 0.0,
+              "width": 13.1,
+              "height": 83.06,
+              "rotation": 357.89,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 40.7,
+              "y": 0.0,
+              "width": 12.1,
+              "height": 82.46,
+              "rotation": 357.87,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 53.0,
+              "y": 9.0,
+              "width": 7.61,
+              "height": 72.65,
+              "rotation": 357.88,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 60.8,
+              "y": 9.8,
+              "width": 7.21,
+              "height": 71.25,
+              "rotation": 357.96,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 68.2,
+              "y": 10.6,
+              "width": 6.81,
+              "height": 69.94,
+              "rotation": 358.17,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 75.2,
+              "y": 11.4,
+              "width": 6.31,
+              "height": 68.64,
+              "rotation": 358.13,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 81.7,
+              "y": 12.2,
+              "width": 6.31,
+              "height": 67.33,
+              "rotation": 358.16,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 88.2,
+              "y": 15.2,
+              "width": 11.61,
+              "height": 63.86,
+              "rotation": 357.59,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=development_frames/frame_000011.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 0.0,
+              "y": 13.0,
+              "width": 1.0,
+              "height": 74.2,
+              "rotation": 0.0,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 1.2,
+              "y": 12.8,
+              "width": 14.81,
+              "height": 74.24,
+              "rotation": 358.04,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 16.2,
+              "y": 13.5,
+              "width": 15.01,
+              "height": 72.58,
+              "rotation": 357.29,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 31.4,
+              "y": 14.2,
+              "width": 14.11,
+              "height": 71.08,
+              "rotation": 357.35,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 45.7,
+              "y": 15.2,
+              "width": 10.91,
+              "height": 69.37,
+              "rotation": 357.35,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 56.8,
+              "y": 15.5,
+              "width": 10.41,
+              "height": 68.58,
+              "rotation": 357.25,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 67.4,
+              "y": 23.8,
+              "width": 6.2,
+              "height": 59.77,
+              "rotation": 357.28,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 73.8,
+              "y": 23.8,
+              "width": 6.0,
+              "height": 59.26,
+              "rotation": 357.33,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 80.0,
+              "y": 24.0,
+              "width": 5.8,
+              "height": 58.66,
+              "rotation": 357.37,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 86.0,
+              "y": 24.2,
+              "width": 5.6,
+              "height": 58.06,
+              "rotation": 357.42,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 91.8,
+              "y": 24.2,
+              "width": 6.2,
+              "height": 57.65,
+              "rotation": 357.63,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=development_frames/frame_000010.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 0.0,
+              "y": 27.8,
+              "width": 5.5,
+              "height": 64.4,
+              "rotation": 359.87,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 5.6,
+              "y": 41.8,
+              "width": 9.4,
+              "height": 50.6,
+              "rotation": 359.83,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 15.1,
+              "y": 41.8,
+              "width": 8.9,
+              "height": 50.4,
+              "rotation": 359.92,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 24.1,
+              "y": 44.2,
+              "width": 4.9,
+              "height": 47.0,
+              "rotation": 359.64,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 29.1,
+              "y": 44.2,
+              "width": 4.9,
+              "height": 46.6,
+              "rotation": 359.54,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 34.1,
+              "y": 44.2,
+              "width": 4.9,
+              "height": 46.3,
+              "rotation": 359.35,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 39.1,
+              "y": 44.2,
+              "width": 4.7,
+              "height": 46.0,
+              "rotation": 359.26,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 43.9,
+              "y": 49.0,
+              "width": 5.3,
+              "height": 41.01,
+              "rotation": 358.64,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 49.6,
+              "y": 10.5,
+              "width": 15.6,
+              "height": 81.32,
+              "rotation": 358.74,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 64.4,
+              "y": 11.2,
+              "width": 16.1,
+              "height": 79.83,
+              "rotation": 358.5,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 80.6,
+              "y": 11.8,
+              "width": 13.4,
+              "height": 78.44,
+              "rotation": 358.25,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 94.1,
+              "y": 12.4,
+              "width": 5.9,
+              "height": 77.12,
+              "rotation": 358.67,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=development_frames/frame_000009.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 0.0,
+              "y": 12.5,
+              "width": 6.5,
+              "height": 83.0,
+              "rotation": 0.0,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 6.6,
+              "y": 13.5,
+              "width": 12.2,
+              "height": 82.01,
+              "rotation": 0.73,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 18.9,
+              "y": 19.8,
+              "width": 10.6,
+              "height": 75.0,
+              "rotation": 0.51,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 29.6,
+              "y": 26.8,
+              "width": 6.8,
+              "height": 67.2,
+              "rotation": 0.25,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 36.5,
+              "y": 27.5,
+              "width": 5.7,
+              "height": 66.0,
+              "rotation": 0.19,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 42.3,
+              "y": 27.8,
+              "width": 6.1,
+              "height": 65.4,
+              "rotation": 0.2,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 48.5,
+              "y": 41.8,
+              "width": 9.3,
+              "height": 52.2,
+              "rotation": 0.25,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 57.9,
+              "y": 41.8,
+              "width": 8.7,
+              "height": 52.0,
+              "rotation": 0.16,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 66.7,
+              "y": 44.2,
+              "width": 3.7,
+              "height": 48.6,
+              "rotation": 0.18,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 70.5,
+              "y": 44.2,
+              "width": 4.3,
+              "height": 48.3,
+              "rotation": 0.09,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 74.9,
+              "y": 44.2,
+              "width": 4.5,
+              "height": 48.0,
+              "rotation": 0.09,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 79.5,
+              "y": 44.2,
+              "width": 4.5,
+              "height": 47.8,
+              "rotation": 0.09,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 84.1,
+              "y": 49.0,
+              "width": 5.4,
+              "height": 43.0,
+              "rotation": 359.9,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 90.5,
+              "y": 9.0,
+              "width": 9.5,
+              "height": 84.82,
+              "rotation": 358.84,
+              "rectanglelabels": [
+                "book"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=development_frames/frame_000008.jpg"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 0.0,
+              "y": 0.0,
+              "width": 5.5,
+              "height": 99.0,
+              "rectanglelabels": [
+                "book"
+              ],
+              "rotation": 0.0
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 0.8,
+              "y": 0.0,
+              "width": 19.2,
+              "height": 99.5,
+              "rectanglelabels": [
+                "book"
+              ],
+              "rotation": 0.0
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 15.0,
+              "y": 2.2,
+              "width": 15.5,
+              "height": 97.3,
+              "rectanglelabels": [
+                "book"
+              ],
+              "rotation": 0.0
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 26.2,
+              "y": 1.8,
+              "width": 17.3,
+              "height": 98.2,
+              "rectanglelabels": [
+                "book"
+              ],
+              "rotation": 0.0
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 38.0,
+              "y": 7.5,
+              "width": 9.5,
+              "height": 92.5,
+              "rectanglelabels": [
+                "book"
+              ],
+              "rotation": 0.0
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 44.0,
+              "y": 7.2,
+              "width": 9.5,
+              "height": 92.8,
+              "rectanglelabels": [
+                "book"
+              ],
+              "rotation": 0.0
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 50.2,
+              "y": 6.8,
+              "width": 9.6,
+              "height": 93.2,
+              "rectanglelabels": [
+                "book"
+              ],
+              "rotation": 0.0
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 56.5,
+              "y": 6.8,
+              "width": 11.7,
+              "height": 93.2,
+              "rectanglelabels": [
+                "book"
+              ],
+              "rotation": 0.0
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 66.2,
+              "y": 8.2,
+              "width": 11.8,
+              "height": 91.8,
+              "rectanglelabels": [
+                "book"
+              ],
+              "rotation": 0.0
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 76.2,
+              "y": 8.0,
+              "width": 13.0,
+              "height": 92.0,
+              "rectanglelabels": [
+                "book"
+              ],
+              "rotation": 0.0
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 88.2,
+              "y": 7.8,
+              "width": 11.8,
+              "height": 92.2,
+              "rectanglelabels": [
+                "book"
+              ],
+              "rotation": 0.0
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

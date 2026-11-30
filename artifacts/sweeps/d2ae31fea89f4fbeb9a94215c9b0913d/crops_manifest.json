@@ -1,0 +1,597 @@
+[
+  {
+    "book_id": "B00001",
+    "crop_ref": "crops/book_000000_000.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000000_000.jpg"
+  },
+  {
+    "book_id": "B00002",
+    "crop_ref": "crops/book_000000_001.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000000_001.jpg"
+  },
+  {
+    "book_id": "B00003",
+    "crop_ref": "crops/book_000000_002.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000000_002.jpg"
+  },
+  {
+    "book_id": "B00004",
+    "crop_ref": "crops/book_000000_003.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000000_003.jpg"
+  },
+  {
+    "book_id": "B00005",
+    "crop_ref": "crops/book_000000_004.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000000_004.jpg"
+  },
+  {
+    "book_id": "B00006",
+    "crop_ref": "crops/book_000000_005.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000000_005.jpg"
+  },
+  {
+    "book_id": "B00007",
+    "crop_ref": "crops/book_000000_006.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000000_006.jpg"
+  },
+  {
+    "book_id": "B00008",
+    "crop_ref": "crops/book_000000_007.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000000_007.jpg"
+  },
+  {
+    "book_id": "B00009",
+    "crop_ref": "crops/book_000001_000.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000001_000.jpg"
+  },
+  {
+    "book_id": "B00010",
+    "crop_ref": "crops/book_000001_001.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000001_001.jpg"
+  },
+  {
+    "book_id": "B00011",
+    "crop_ref": "crops/book_000001_002.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000001_002.jpg"
+  },
+  {
+    "book_id": "B00012",
+    "crop_ref": "crops/book_000001_003.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000001_003.jpg"
+  },
+  {
+    "book_id": "B00013",
+    "crop_ref": "crops/book_000001_004.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000001_004.jpg"
+  },
+  {
+    "book_id": "B00014",
+    "crop_ref": "crops/book_000001_005.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000001_005.jpg"
+  },
+  {
+    "book_id": "B00015",
+    "crop_ref": "crops/book_000001_006.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000001_006.jpg"
+  },
+  {
+    "book_id": "B00016",
+    "crop_ref": "crops/book_000002_000.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000002_000.jpg"
+  },
+  {
+    "book_id": "B00017",
+    "crop_ref": "crops/book_000002_001.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000002_001.jpg"
+  },
+  {
+    "book_id": "B00018",
+    "crop_ref": "crops/book_000002_002.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000002_002.jpg"
+  },
+  {
+    "book_id": "B00019",
+    "crop_ref": "crops/book_000002_003.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000002_003.jpg"
+  },
+  {
+    "book_id": "B00020",
+    "crop_ref": "crops/book_000002_004.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000002_004.jpg"
+  },
+  {
+    "book_id": "B00021",
+    "crop_ref": "crops/book_000002_005.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000002_005.jpg"
+  },
+  {
+    "book_id": "B00022",
+    "crop_ref": "crops/book_000002_006.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000002_006.jpg"
+  },
+  {
+    "book_id": "B00023",
+    "crop_ref": "crops/book_000002_007.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000002_007.jpg"
+  },
+  {
+    "book_id": "B00024",
+    "crop_ref": "crops/book_000003_000.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000003_000.jpg"
+  },
+  {
+    "book_id": "B00025",
+    "crop_ref": "crops/book_000003_001.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000003_001.jpg"
+  },
+  {
+    "book_id": "B00026",
+    "crop_ref": "crops/book_000003_002.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000003_002.jpg"
+  },
+  {
+    "book_id": "B00027",
+    "crop_ref": "crops/book_000003_003.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000003_003.jpg"
+  },
+  {
+    "book_id": "B00028",
+    "crop_ref": "crops/book_000003_004.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000003_004.jpg"
+  },
+  {
+    "book_id": "B00029",
+    "crop_ref": "crops/book_000003_005.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000003_005.jpg"
+  },
+  {
+    "book_id": "B00030",
+    "crop_ref": "crops/book_000003_006.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000003_006.jpg"
+  },
+  {
+    "book_id": "B00031",
+    "crop_ref": "crops/book_000003_007.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000003_007.jpg"
+  },
+  {
+    "book_id": "B00032",
+    "crop_ref": "crops/book_000003_008.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000003_008.jpg"
+  },
+  {
+    "book_id": "B00033",
+    "crop_ref": "crops/book_000004_000.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000004_000.jpg"
+  },
+  {
+    "book_id": "B00034",
+    "crop_ref": "crops/book_000004_001.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000004_001.jpg"
+  },
+  {
+    "book_id": "B00035",
+    "crop_ref": "crops/book_000004_002.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000004_002.jpg"
+  },
+  {
+    "book_id": "B00036",
+    "crop_ref": "crops/book_000004_003.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000004_003.jpg"
+  },
+  {
+    "book_id": "B00037",
+    "crop_ref": "crops/book_000004_004.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000004_004.jpg"
+  },
+  {
+    "book_id": "B00038",
+    "crop_ref": "crops/book_000004_005.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000004_005.jpg"
+  },
+  {
+    "book_id": "B00039",
+    "crop_ref": "crops/book_000004_006.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000004_006.jpg"
+  },
+  {
+    "book_id": "B00040",
+    "crop_ref": "crops/book_000004_007.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000004_007.jpg"
+  },
+  {
+    "book_id": "B00041",
+    "crop_ref": "crops/book_000004_008.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000004_008.jpg"
+  },
+  {
+    "book_id": "B00042",
+    "crop_ref": "crops/book_000005_000.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000005_000.jpg"
+  },
+  {
+    "book_id": "B00043",
+    "crop_ref": "crops/book_000005_001.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000005_001.jpg"
+  },
+  {
+    "book_id": "B00044",
+    "crop_ref": "crops/book_000005_002.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000005_002.jpg"
+  },
+  {
+    "book_id": "B00045",
+    "crop_ref": "crops/book_000005_003.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000005_003.jpg"
+  },
+  {
+    "book_id": "B00046",
+    "crop_ref": "crops/book_000005_004.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000005_004.jpg"
+  },
+  {
+    "book_id": "B00047",
+    "crop_ref": "crops/book_000005_005.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000005_005.jpg"
+  },
+  {
+    "book_id": "B00048",
+    "crop_ref": "crops/book_000005_006.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000005_006.jpg"
+  },
+  {
+    "book_id": "B00049",
+    "crop_ref": "crops/book_000005_007.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000005_007.jpg"
+  },
+  {
+    "book_id": "B00050",
+    "crop_ref": "crops/book_000005_008.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000005_008.jpg"
+  },
+  {
+    "book_id": "B00051",
+    "crop_ref": "crops/book_000005_009.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000005_009.jpg"
+  },
+  {
+    "book_id": "B00052",
+    "crop_ref": "crops/book_000006_000.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000006_000.jpg"
+  },
+  {
+    "book_id": "B00053",
+    "crop_ref": "crops/book_000006_001.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000006_001.jpg"
+  },
+  {
+    "book_id": "B00054",
+    "crop_ref": "crops/book_000006_002.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000006_002.jpg"
+  },
+  {
+    "book_id": "B00055",
+    "crop_ref": "crops/book_000006_003.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000006_003.jpg"
+  },
+  {
+    "book_id": "B00056",
+    "crop_ref": "crops/book_000006_004.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000006_004.jpg"
+  },
+  {
+    "book_id": "B00057",
+    "crop_ref": "crops/book_000006_005.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000006_005.jpg"
+  },
+  {
+    "book_id": "B00058",
+    "crop_ref": "crops/book_000006_006.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000006_006.jpg"
+  },
+  {
+    "book_id": "B00059",
+    "crop_ref": "crops/book_000006_007.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000006_007.jpg"
+  },
+  {
+    "book_id": "B00060",
+    "crop_ref": "crops/book_000006_008.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000006_008.jpg"
+  },
+  {
+    "book_id": "B00061",
+    "crop_ref": "crops/book_000007_000.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000007_000.jpg"
+  },
+  {
+    "book_id": "B00062",
+    "crop_ref": "crops/book_000007_001.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000007_001.jpg"
+  },
+  {
+    "book_id": "B00063",
+    "crop_ref": "crops/book_000007_002.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000007_002.jpg"
+  },
+  {
+    "book_id": "B00064",
+    "crop_ref": "crops/book_000007_003.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000007_003.jpg"
+  },
+  {
+    "book_id": "B00065",
+    "crop_ref": "crops/book_000007_004.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000007_004.jpg"
+  },
+  {
+    "book_id": "B00066",
+    "crop_ref": "crops/book_000007_005.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000007_005.jpg"
+  },
+  {
+    "book_id": "B00067",
+    "crop_ref": "crops/book_000007_006.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000007_006.jpg"
+  },
+  {
+    "book_id": "B00068",
+    "crop_ref": "crops/book_000007_007.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000007_007.jpg"
+  },
+  {
+    "book_id": "B00069",
+    "crop_ref": "crops/book_000007_008.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000007_008.jpg"
+  },
+  {
+    "book_id": "B00070",
+    "crop_ref": "crops/book_000007_009.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000007_009.jpg"
+  },
+  {
+    "book_id": "B00071",
+    "crop_ref": "crops/book_000007_010.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000007_010.jpg"
+  },
+  {
+    "book_id": "B00072",
+    "crop_ref": "crops/book_000007_011.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000007_011.jpg"
+  },
+  {
+    "book_id": "B00073",
+    "crop_ref": "crops/book_000008_000.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000008_000.jpg"
+  },
+  {
+    "book_id": "B00074",
+    "crop_ref": "crops/book_000008_001.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000008_001.jpg"
+  },
+  {
+    "book_id": "B00075",
+    "crop_ref": "crops/book_000008_002.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000008_002.jpg"
+  },
+  {
+    "book_id": "B00076",
+    "crop_ref": "crops/book_000008_003.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000008_003.jpg"
+  },
+  {
+    "book_id": "B00077",
+    "crop_ref": "crops/book_000008_004.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000008_004.jpg"
+  },
+  {
+    "book_id": "B00078",
+    "crop_ref": "crops/book_000008_005.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000008_005.jpg"
+  },
+  {
+    "book_id": "B00079",
+    "crop_ref": "crops/book_000008_006.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000008_006.jpg"
+  },
+  {
+    "book_id": "B00080",
+    "crop_ref": "crops/book_000008_007.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000008_007.jpg"
+  },
+  {
+    "book_id": "B00081",
+    "crop_ref": "crops/book_000008_008.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000008_008.jpg"
+  },
+  {
+    "book_id": "B00082",
+    "crop_ref": "crops/book_000008_009.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000008_009.jpg"
+  },
+  {
+    "book_id": "B00083",
+    "crop_ref": "crops/book_000008_010.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000008_010.jpg"
+  },
+  {
+    "book_id": "B00084",
+    "crop_ref": "crops/book_000008_011.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000008_011.jpg"
+  },
+  {
+    "book_id": "B00085",
+    "crop_ref": "crops/book_000008_012.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000008_012.jpg"
+  },
+  {
+    "book_id": "B00086",
+    "crop_ref": "crops/book_000008_013.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000008_013.jpg"
+  },
+  {
+    "book_id": "B00087",
+    "crop_ref": "crops/book_000009_000.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000009_000.jpg"
+  },
+  {
+    "book_id": "B00088",
+    "crop_ref": "crops/book_000009_001.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000009_001.jpg"
+  },
+  {
+    "book_id": "B00089",
+    "crop_ref": "crops/book_000009_002.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000009_002.jpg"
+  },
+  {
+    "book_id": "B00090",
+    "crop_ref": "crops/book_000009_003.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000009_003.jpg"
+  },
+  {
+    "book_id": "B00091",
+    "crop_ref": "crops/book_000009_004.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000009_004.jpg"
+  },
+  {
+    "book_id": "B00092",
+    "crop_ref": "crops/book_000009_005.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000009_005.jpg"
+  },
+  {
+    "book_id": "B00093",
+    "crop_ref": "crops/book_000009_006.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000009_006.jpg"
+  },
+  {
+    "book_id": "B00094",
+    "crop_ref": "crops/book_000009_007.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000009_007.jpg"
+  },
+  {
+    "book_id": "B00095",
+    "crop_ref": "crops/book_000009_008.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000009_008.jpg"
+  },
+  {
+    "book_id": "B00096",
+    "crop_ref": "crops/book_000009_009.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000009_009.jpg"
+  },
+  {
+    "book_id": "B00097",
+    "crop_ref": "crops/book_000009_010.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000009_010.jpg"
+  },
+  {
+    "book_id": "B00098",
+    "crop_ref": "crops/book_000009_011.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000009_011.jpg"
+  },
+  {
+    "book_id": "B00099",
+    "crop_ref": "crops/book_000009_012.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000009_012.jpg"
+  },
+  {
+    "book_id": "B00100",
+    "crop_ref": "crops/book_000009_013.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000009_013.jpg"
+  },
+  {
+    "book_id": "B00101",
+    "crop_ref": "crops/book_000010_000.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000010_000.jpg"
+  },
+  {
+    "book_id": "B00102",
+    "crop_ref": "crops/book_000010_001.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000010_001.jpg"
+  },
+  {
+    "book_id": "B00103",
+    "crop_ref": "crops/book_000010_002.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000010_002.jpg"
+  },
+  {
+    "book_id": "B00104",
+    "crop_ref": "crops/book_000010_003.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000010_003.jpg"
+  },
+  {
+    "book_id": "B00105",
+    "crop_ref": "crops/book_000010_004.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000010_004.jpg"
+  },
+  {
+    "book_id": "B00106",
+    "crop_ref": "crops/book_000010_005.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000010_005.jpg"
+  },
+  {
+    "book_id": "B00107",
+    "crop_ref": "crops/book_000010_006.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000010_006.jpg"
+  },
+  {
+    "book_id": "B00108",
+    "crop_ref": "crops/book_000010_007.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000010_007.jpg"
+  },
+  {
+    "book_id": "B00109",
+    "crop_ref": "crops/book_000011_000.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000011_000.jpg"
+  },
+  {
+    "book_id": "B00110",
+    "crop_ref": "crops/book_000011_001.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000011_001.jpg"
+  },
+  {
+    "book_id": "B00111",
+    "crop_ref": "crops/book_000011_002.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000011_002.jpg"
+  },
+  {
+    "book_id": "B00112",
+    "crop_ref": "crops/book_000011_003.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000011_003.jpg"
+  },
+  {
+    "book_id": "B00113",
+    "crop_ref": "crops/book_000011_004.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000011_004.jpg"
+  },
+  {
+    "book_id": "B00114",
+    "crop_ref": "crops/book_000011_005.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000011_005.jpg"
+  },
+  {
+    "book_id": "B00115",
+    "crop_ref": "crops/book_000011_006.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000011_006.jpg"
+  },
+  {
+    "book_id": "B00116",
+    "crop_ref": "crops/book_000011_007.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000011_007.jpg"
+  },
+  {
+    "book_id": "B00117",
+    "crop_ref": "crops/book_000011_008.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000011_008.jpg"
+  },
+  {
+    "book_id": "B00118",
+    "crop_ref": "crops/book_000011_009.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000011_009.jpg"
+  },
+  {
+    "book_id": "B00119",
+    "crop_ref": "crops/book_000011_010.jpg",
+    "crop_path": "/home/RohitGolabhavi/projects/awesome-llm-apps/voice_ai_agents/insurance_claim_book_shelf_sweep_v2/artifacts/sweeps/d2ae31fea89f4fbeb9a94215c9b0913d/crops/book_000011_010.jpg"
+  }
+]
